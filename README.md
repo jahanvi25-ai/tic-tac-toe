@@ -1,2 +1,2 @@
-# tic-tac-toe
+# MyIntro Page
 my first mini project
