@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3D Developer Portfolio
 
 A modern **3D interactive portfolio website** built to showcase my skills, projects, and experience.  
@@ -68,3 +69,8 @@ Feel free to connect through the **Contact section** on the portfolio for collab
 ---
 
 ⭐ If you like this project, consider giving it a star on GitHub.
+=======
+# MyIntro Page
+my most amazing project
+
+
