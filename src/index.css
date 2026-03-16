@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+*{
+  scroll-behavior: smooth;
+}
+
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+  60% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.ping-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #39da08; /* violet */
+  box-shadow: 0 0 8px #18d60b, 0 0 16px #39d30e;
+  animation: pingScale 1.2s ease-in-out infinite;
+}
+
+@keyframes pingScale {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+ .grid-container {
+    @apply w-full h-full border-2 border-gray-900 bg-black/85 rounded-xl sm:p-7 p-2 flex flex-col gap-2;
+  }
+
+  .grid-headtext {
+    @apply text-xl font-semibold  text-white ;
+   
+  }
+
+   .grid-subtext {
+    @apply text-[#afb0b6] text-base;
+  }
+
+   .btn {
+    @apply flex gap-4 items-center justify-center cursor-pointer p-3 rounded-md bg-gray-900/60 transition-all active:scale-95 text-white mx-auto;
+  }
+  .btn-ping {
+    @apply animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75;
+  }
+
+  .btn-ping_dot {
+    @apply relative inline-flex rounded-full h-3 w-3 bg-green-500;
+  }
+
+   .copy-container {
+    @apply cursor-pointer flex justify-center items-center gap-2;
+  }
+
+  .text-gray_gradient {
+    @apply bg-gradient-to-r from-[#BEC1CF] from-60% via-[#D5D8EA] via-60% to-[#D5D8EA] to-100% bg-clip-text text-transparent;
+  }
+
+  .c-space {
+    @apply sm:px-10 px-5;
+  }
+
+  .head-text {
+    @apply sm:text-4xl text-3xl text-white font-semibold ;
+  }
+
+  .tech-logo {
+    @apply w-10 h-10 rounded-md p-2 bg-gray-900  backdrop-filter backdrop-blur-lg flex justify-center items-center;
+  }
+
+  .arrow-btn {
+    @apply w-10 h-10 p-3 cursor-pointer active:scale-95 transition-all rounded-full ;
+  }
+
+  .contact-container {
+    @apply max-w-xl relative z-10 sm:px-10 px-5 mt-20;
+  }
+
+  .field-label {
+    @apply text-lg  text-white/60;
+  }
+
+  .field-input {
+    @apply w-full bg-black/30  px-5 py-2 min-h-14 rounded-lg placeholder:text-white/50 text-lg text-white/80 shadow-black/20 shadow-2xl focus:outline-none;
+  }
+
+  .field-btn {
+    @apply bg-black/50  px-5 w-full py-2 min-h-12 rounded-lg shadow-black/20 shadow-2xl flex justify-center items-center text-lg text-white gap-3;
+  }
+
+  .field-btn_arrow {
+    @apply w-2.5 h-2.5 object-contain invert brightness-0;
+  }
+
+   .social-icon {
+    @apply w-12 h-12 mx-auto rounded-full flex justify-center items-center bg-black/50 border border-black;
+  }
+
+  .work-container {
+    @apply grid lg:grid-cols-3 grid-cols-1 gap-5 mt-12;
+  }
+
+  .work-canvas {
+    @apply col-span-1 rounded-lg  bg-mist-950 border border-black;
+  }
+
+  .work-content {
+    @apply col-span-2 rounded-lg bg-mist-950 border border-black;
+  }
+
+  .work-content_container {
+    @apply grid grid-cols-[auto_1fr] items-start gap-5  transition-all ease-in-out duration-500 cursor-pointer hover:bg-white/10 rounded-lg sm:px-5 px-2.5;
+  }
+
+  .work-content_logo {
+    @apply rounded-3xl w-16 h-16 p-2 bg-gray-900;
+  }
+
+  .work-content_bar {
+    @apply flex-1 w-0.5 mt-4 h-full bg-gray-900 group-hover:bg-gray-700 group-last:hidden;
+  }
