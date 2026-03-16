@@ -1,16 +1,70 @@
-# React + Vite
+# 3D Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **3D interactive portfolio website** built to showcase my skills, projects, and experience.  
+The website focuses on smooth animations, immersive 3D visuals, and a clean responsive design.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Full **3D interactive feel** with multiple 3D models
+- Smooth **GSAP animations**
+- Clean and responsive **Tailwind CSS design**
+- **Hero Section** introducing the portfolio
+- **About Section** with personal and technical information
+- **Practical Experience Section** highlighting skills and experience
+- **Projects Section** with **live deployed project links**
+- **Contact Section** for easy communication
+- Modern UI with smooth scrolling and transitions
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**
+- **Three.js / 3D Models**
+- **GSAP (GreenSock Animation Platform)**
+- **Tailwind CSS**
+- **JavaScript**
+- **Vite**
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+ ├── components
+ ├── sections
+ ├── assets
+ ├── constants
+ └── App.jsx
+```
+
+## ⚡ Installation
+
+Clone the repository and install dependencies.
+
+```bash
+git clone https://github.com/your-username/portfolio.git
+cd portfolio
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 🌐 Live Projects
+
+All projects listed in the **Projects Section** include links to their **live deployed versions** so visitors can directly explore them.
+
+## 📬 Contact
+
+Feel free to connect through the **Contact section** on the portfolio for collaborations or opportunities.
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub.
